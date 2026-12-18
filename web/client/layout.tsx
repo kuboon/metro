@@ -46,7 +46,10 @@ export function Layout(handle: Handle<LayoutProps>) {
       >
         <head>
           <meta charset="utf-8" />
-          <meta name="viewport" content="width=device-width, initial-scale=1" />
+          <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, interactive-widget=resizes-content"
+          />
           <title>{title}</title>
           <meta name="description" content={description} />
           <meta property="og:type" content="website" />
